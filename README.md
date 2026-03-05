@@ -8,7 +8,7 @@ En el caso planteado, Camila y Diego viajan constantemente por trabajo y necesit
 
 El programa se ejecuta desde la terminal y guía al usuario paso a paso para ingresar la información necesaria.
 
----
+
 
 ## Objetivo del Proyecto
 
@@ -19,7 +19,7 @@ El objetivo de este proyecto es aplicar conceptos básicos de programación en P
 * Entrada de datos mediante `input()`.
 * Aplicación de operaciones matemáticas para realizar conversiones.
 
----
+
 
 ## Cómo Funciona
 
@@ -32,7 +32,8 @@ El programa solicita al usuario la siguiente información:
 
 Con estos datos, el programa calcula el equivalente en la moneda destino y muestra el resultado en pantalla.
 
----
+
+
 
 ## Fórmula Utilizada
 
@@ -53,12 +54,12 @@ Entonces:
 300 × 150 = 45000 JPY
 ```
 
----
+
 
 ## Estructura del Proyecto
 
 ```
-currency-exchange-calculator
+CalDivisias
 │
 ├── main.py
 ├── README.md
@@ -69,7 +70,7 @@ currency-exchange-calculator
 * **README.md:** documentación del proyecto.
 * **.gitignore:** indica qué archivos Git debe ignorar.
 
----
+
 
 ## Ejemplo de Uso
 
@@ -88,7 +89,7 @@ Resultado:
 300 USD equivalen a 45000 JPY
 ```
 
----
+
 
 ## Conclusión
 
